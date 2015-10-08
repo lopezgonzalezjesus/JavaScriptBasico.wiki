@@ -1,1 +1,0 @@
-Los ejercicios del repositorio son los que se encuentran en el tutorial sobre JavaScript de <a href="http://librosweb.es/libro/javascript/">www.librosweb.es</a>, donde se puede ver el enunciado de cada uno de ellos.
